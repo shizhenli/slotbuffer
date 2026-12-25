@@ -1,0 +1,36 @@
+{
+  "slug": "slotbuffer",
+  "siteId": "G19-slotbuffer",
+  "brandName": "SlotBuffer",
+  "tagline": "Service Appointment Scheduling & Buffer Planning",
+  "niche": "Service providers scheduling appointments with realistic buffers",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/slotbuffer",
+  "ga4MeasurementId": "",
+  "productName": "Appointment Slot & Buffer Planner",
+  "productShortName": "Slot & Buffer Planner",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_77eLCHDHpUU3q9rKYQo4hk",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "swiss-clean",
+  "heroImage": "/images/slotbuffer-hero.jpg",
+  "guideSlugs": [
+    "appointment-buffer-scheduling-guide",
+    "no-show-deposit-revenue-guide"
+  ],
+  "tools": [
+    "/tools/daily-slot-capacity/",
+    "/tools/noshow-impact-calculator/",
+    "/tools/service-turnaround-planner/",
+    "/tools/utilization-revenue-target/"
+  ],
+  "theme": {
+    "bg": "#F5F9FC",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#0369A1",
+    "accent_soft": "#E0F2FE",
+    "secondary": "#0F766E"
+  }
+}

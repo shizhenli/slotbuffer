@@ -1,0 +1,1872 @@
+{
+  "slug": "slotbuffer",
+  "siteId": "G19-slotbuffer",
+  "brandName": "SlotBuffer",
+  "designVariant": "swiss-clean",
+  "tagline": "Service Appointment Scheduling & Buffer Planning",
+  "siteUrl": "https://slotbuffer.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_77eLCHDHpUU3q9rKYQo4hk",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Appointment Slot & Buffer Planner",
+  "productShortName": "Slot & Buffer Planner",
+  "serviceOnly": false,
+  "niche": "Service providers scheduling appointments with realistic buffers",
+  "hero": {
+    "eyebrow": "Appointment capacity, buffers and no-show control",
+    "titleHtml": "Book the day you can actually deliver — <em>buffer included.</em>",
+    "lead": "SlotBuffer turns open hours, appointment length, cleanup, admin and no-show risk into a realistic daily capacity, a deposit plan and a weekly revenue target you can schedule against.",
+    "primaryCta": "Try the free slot capacity calculator",
+    "secondaryCta": "Get the $19 planner",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for appointment-based service businesses",
+      "Workbook works offline"
+    ],
+    "chip": "For salons, clinics, coaches and trade services",
+    "badgeLabel": "Sample clinic day",
+    "badgeValue": "7 slots",
+    "badgeNote": "45-min visits · 10-min buffer · 84% booked",
+    "heroAlt": "A clean appointment calendar with blocked buffer strips, a deposit note and a daily schedule card"
+  },
+  "seo": {
+    "homeTitle": "Appointment Capacity, Buffer & No-Show Calculators | SlotBuffer",
+    "homeDescription": "Free calculators for service businesses: plan daily appointment slots with realistic buffers, measure no-show revenue loss and deposits, time true service turnarounds and set a weekly booking revenue target — plus a $19 offline planner.",
+    "proKitTitle": "SlotBuffer Appointment Slot & Buffer Planner — $19 Offline Scheduling Workbook",
+    "proKitDescription": "Plan a bookable day with four linked worksheets: slot capacity, no-show impact, service turnaround and weekly revenue target. Buffer formulas, deposit scenarios, a daily planner and a service starter in one $19 kit.",
+    "guidesTitle": "Appointment Buffer, No-Show & Booking Revenue Guides | SlotBuffer",
+    "guidesDescription": "Practical guides for appointment-based businesses: set buffer time per slot, calculate the true cost of no-shows and deposits, plan realistic daily capacity and close a weekly revenue gap."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to fill the calendar",
+    "title": "From “we can squeeze you in” to a day that actually fits.",
+    "lead": "Appointment businesses lose money in the gaps between bookings: a 45-minute service that takes 55, a no-show at 9 am that empties the whole morning and a daily schedule built as if buffers, lunch and admin do not exist. SlotBuffer puts capacity, buffer, turnaround and no-show risk on one page.",
+    "beforeTag": "Before SlotBuffer",
+    "beforeTitle": "Overbooked, running late, chasing no-shows.",
+    "beforeLead": "You book every open square on the calendar, then spend the day catching up. No-shows are treated as bad luck rather than a number, deposits are guessed and the weekly revenue target is a hope instead of a schedule.",
+    "beforeItems": [
+      "Appointments booked back to back with no cleanup, reset or admin buffer.",
+      "Service length based on the best-case visit instead of the true turnaround.",
+      "No-show losses invisible, so the deposit policy stays too low or does not exist.",
+      "A revenue target with no calculation of how many slots and hours it needs."
+    ],
+    "afterTag": "With SlotBuffer",
+    "afterTitle": "Capacitated, buffered, protected and booked.",
+    "afterLead": "You calculate the real number of slots the day can hold, add buffer to every appointment, put a deposit number on no-show risk and check weekly utilization against the revenue target before opening the calendar.",
+    "afterItems": [
+      "A daily slot capacity that accounts for lunch, admin, buffers and a utilization cap.",
+      "A true service turnaround that includes setup, cleanup and realistic overrun.",
+      "A no-show impact number and a deposit percentage that protects the week.",
+      "A weekly utilization and revenue view that shows the gap in appointments, not just dollars."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Appointment Slot & Buffer Planner",
+        "description": "Four linked worksheets: Slot Capacity, No-Show Impact, Turnaround Plan and Revenue Target.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Daily Slot & Buffer Planner",
+        "description": "A printable day sheet with appointment blocks, buffer strips, admin time and a utilization check.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "No-Show & Deposit Policy Sheet",
+        "description": "A plain-language deposit, cancellation and confirmation policy template for the booking page.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "CSV",
+        "title": "Service & Buffer Starter",
+        "description": "Editable rows for common services, appointment lengths, setup, cleanup, buffers and average tickets.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the scheduling workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Appointment Slot & Buffer Planner — built for a clinic, salon, studio or solo service provider booking from a phone.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One calendar, one honest capacity number.",
+    "sideLead": "No blank tabs. Set the open hours and buffers, check the real service cycle, see what no-shows cost and match the weekly calendar to the revenue target.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a printable daily planner, a no-show and deposit policy sheet and an editable service and buffer starter.",
+    "imageAlt": "Illustrated preview of the SlotBuffer slot capacity, no-show impact, turnaround plan and revenue target workbook tabs",
+    "tabs": [
+      {
+        "key": "capacity",
+        "label": "Slot Capacity",
+        "sheetTitle": "Slot_Capacity.xlsx · Clinic week · 45-min visits",
+        "columns": [
+          "Day",
+          "Open hrs",
+          "Appts",
+          "Buffer min",
+          "Utilization"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Mon",
+            "8",
+            "7",
+            "70",
+            "82%"
+          ],
+          [
+            "Tue",
+            "8",
+            "6",
+            "60",
+            "76%"
+          ],
+          [
+            "Wed",
+            "7",
+            "5",
+            "50",
+            "71%"
+          ],
+          [
+            "Thu",
+            "8",
+            "7",
+            "70",
+            "84%"
+          ]
+        ],
+        "highlight": [
+          "4 days",
+          "25 appointments",
+          "250 buffer min",
+          "78% utilization",
+          "7 slots/day"
+        ],
+        "footer": "Slot count uses 45-minute appointments, 10-minute buffers, 45 minutes for lunch and 60 minutes for admin.",
+        "pill": "7 slots per full day"
+      },
+      {
+        "key": "noshow",
+        "label": "No-Show Impact",
+        "sheetTitle": "No_Show_Impact.xlsx · Monthly revenue at risk",
+        "columns": [
+          "Service",
+          "Weekly appts",
+          "No-show %",
+          "Lost/mo",
+          "Deposit"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Hair colour",
+            "42",
+            "8%",
+            "$1,455",
+            "25%"
+          ],
+          [
+            "Dental hygiene",
+            "55",
+            "5%",
+            "$1,048",
+            "20%"
+          ],
+          [
+            "Massage",
+            "24",
+            "10%",
+            "$816",
+            "30%"
+          ],
+          [
+            "Coaching",
+            "18",
+            "6%",
+            "$441",
+            "50%"
+          ]
+        ],
+        "highlight": [
+          "4 services",
+          "139 weekly appts",
+          "6.9% no-shows",
+          "$3,760 lost/mo",
+          "Deposits 20–50%"
+        ],
+        "footer": "Lost revenue is weekly no-shows times average ticket, annualised across the month; deposits reduce the net loss.",
+        "pill": "$3,760 monthly at risk"
+      },
+      {
+        "key": "turnaround",
+        "label": "Turnaround Plan",
+        "sheetTitle": "Turnaround_Plan.xlsx · True service cycle",
+        "columns": [
+          "Service",
+          "Chair min",
+          "Reset min",
+          "Overrun",
+          "True cycle"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Hair colour",
+            "90",
+            "15",
+            "12%",
+            "111"
+          ],
+          [
+            "Massage",
+            "50",
+            "10",
+            "8%",
+            "64"
+          ],
+          [
+            "Dental hygiene",
+            "40",
+            "8",
+            "15%",
+            "55"
+          ],
+          [
+            "Consult",
+            "30",
+            "5",
+            "10%",
+            "40"
+          ]
+        ],
+        "highlight": [
+          "4 services",
+          "3.5 h chair/day",
+          "270 min cycle total",
+          "15% top overrun",
+          "10 min buffer"
+        ],
+        "footer": "True cycle includes service overrun, setup, cleanup and the buffer between appointments.",
+        "pill": "59-minute average cycle"
+      },
+      {
+        "key": "revenue",
+        "label": "Revenue Target",
+        "sheetTitle": "Revenue_Target.xlsx · Week 18 booking check",
+        "columns": [
+          "Metric",
+          "This week",
+          "Target",
+          "Gap",
+          "Action"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Booked hours",
+            "24",
+            "26",
+            "2",
+            "Open 2 slots"
+          ],
+          [
+            "Revenue",
+            "$3,240",
+            "$3,800",
+            "$560",
+            "7 more visits"
+          ],
+          [
+            "Utilization",
+            "75%",
+            "85%",
+            "10%",
+            "Open Friday"
+          ],
+          [
+            "No-shows",
+            "3",
+            "1",
+            "2",
+            "Confirm at 48h"
+          ]
+        ],
+        "highlight": [
+          "Weekly gap",
+          "$560 short",
+          "7 visits short",
+          "2 open slots",
+          "Deposit follow-up"
+        ],
+        "footer": "Booked hours, revenue and utilization are compared with the weekly target; the action column turns the gap into a booking step.",
+        "pill": "$560 weekly gap"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will SlotBuffer work for a solo service provider?",
+      "a": "Yes. It is built for one-person salons, clinics, coaching practices and trade services as well as small teams. Enter your own open hours, appointment lengths and buffers, and the workbook shows the slots you can sell without overbooking."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-booking charges or renewals. The free web calculators stay free, and the workbook, daily planner, policy sheet and service starter are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need booking software to use the planner?",
+      "a": "No. The planner is a standard .xlsx workbook plus printable PDFs and a .csv starter. Use it alongside any booking tool, or print the daily planner and write in the appointments. It does not connect to a calendar or process payments."
+    },
+    {
+      "q": "How do I choose a buffer time between appointments?",
+      "a": "Start with the time you actually need to reset the room, write notes and greet the next client. Many services use 5–15 minutes, with more for treatments that need cleanup or setup. The turnaround calculator shows the true cycle so you can test the number against your day."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to set your service times, buffer or deposit policy, email support and we will help you get the planner running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A calendar you can trust.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the day around hope, the planner is $19 once — and it is yours to keep.",
+    "cardEyebrow": "SlotBuffer Appointment Slot & Buffer Planner",
+    "cardTitle": "Slot capacity, no-show impact, turnaround and revenue target in one workbook.",
+    "cardLead": "A complete scheduling kit for appointment-based services: daily slot capacity with buffers, no-show and deposit modelling, true service turnaround and a weekly revenue check.",
+    "note": "No subscription. No per-booking fees. Works offline.",
+    "features": [
+      "4-tab Appointment Slot & Buffer Planner (.xlsx)",
+      "Printable daily slot and buffer day sheet (PDF)",
+      "No-show and deposit policy sheet (PDF)",
+      "Service and buffer starter with editable times and tickets (.csv)",
+      "Capacity, turnaround and revenue formulas linked across tabs",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Planner — $19",
+    "guarantee": "14-day money-back guarantee. If the planner does not fit your booking workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Appointment Slot & Buffer Planner",
+    "heroEyebrow": "SlotBuffer Appointment Slot & Buffer Planner",
+    "heroTitle": "Book the day around what the work actually takes.",
+    "heroLead": "Stop squeezing appointments into every open square and hoping the day holds. Get one offline workbook that keeps slot capacity, buffers, no-show risk, true turnaround and the weekly revenue target in sync — built for appointment-based service providers.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-booking charges. 14-day money-back guarantee.",
+    "cta": "Get the Planner — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: slot capacity, no-show impact, a true turnaround plan and a weekly revenue target that turns the gap into a booking action.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from open hours to a booked week.",
+    "stepsLead": "Set your open hours, service times and buffers once. After that, each week is a short update against real appointments instead of a blank calendar.",
+    "steps": [
+      {
+        "title": "Set open hours, lunch, admin and buffers",
+        "description": "Enter the time you are actually available, the appointment length and the buffer between clients. The capacity tab returns the realistic number of slots per day."
+      },
+      {
+        "title": "Check turnaround and no-show exposure",
+        "description": "Use the true service cycle to confirm the schedule is not based on best-case timing, then model the monthly revenue at risk from no-shows and the deposit needed to reduce it."
+      },
+      {
+        "title": "Match the week to the revenue target",
+        "description": "Compare booked hours, utilization and revenue with the target. The gap is converted into slots, appointments or open hours so the next action is clear."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 planner.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the day sheet for the desk and use the same formulas for every service.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators answer one scheduling question. The planner runs the week.",
+    "compareLead": "The free web calculators stay free. The planner is for service businesses that want slot capacity, no-show risk, turnaround and revenue targets in one offline file.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Daily capacity",
+        "Calculate one day of slots with lunch, admin, buffer and cap",
+        "Slot Capacity tab with open hours, appointments, buffer minutes and utilization"
+      ],
+      [
+        "No-show loss",
+        "Model one service with weekly appointments, no-show rate and deposit",
+        "No-Show Impact tab with service rows, monthly loss and deposit rates"
+      ],
+      [
+        "Turnaround",
+        "Check one service cycle with setup, cleanup, overrun and buffer",
+        "Turnaround Plan tab with true cycle and daily chair hours"
+      ],
+      [
+        "Weekly revenue",
+        "Compare one week of booked hours with a revenue target",
+        "Revenue Target tab with booked hours, revenue, utilization, gap and action"
+      ],
+      [
+        "Deposit policy",
+        "Test a deposit percentage for one service",
+        "Printable no-show and deposit policy sheet plus policy lines in the workbook"
+      ],
+      [
+        "Daily sheet",
+        "Not included",
+        "Printable daily slot and buffer day sheet for the front desk"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Planner questions",
+    "faqTitle": "A few things service providers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The daily planner and policy sheet are PDFs, and the service starter is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use my own services, times and ticket prices?",
+        "a": "Yes. Replace the example services, appointment lengths, setup and cleanup times, buffers and average tickets with your own. The formulas recalculate capacity, no-show impact, turnaround and revenue targets."
+      },
+      {
+        "q": "Does the planner connect to my calendar or booking software?",
+        "a": "No. It is an offline planning workbook, not a live booking system. Use it to set capacity and deposit policy, then mirror those numbers in your calendar or booking tool and check the results weekly."
+      },
+      {
+        "q": "How do I use the no-show calculator with a deposit?",
+        "a": "Enter the deposit as a percentage of the ticket and the share of no-show deposits you actually manage to keep. The calculator subtracts recovered deposits from lost revenue, so you can see the net annual loss rather than only the gross no-show number."
+      },
+      {
+        "q": "How is the planner delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting up service times, buffers or deposits, email support and we will help you get the planner running."
+      }
+    ],
+    "buyTitle": "Get the SlotBuffer Appointment Slot & Buffer Planner",
+    "buyLead": "Everything you need to plan daily capacity, protect the calendar from no-shows and close the weekly revenue gap — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab slot capacity, no-show impact, turnaround and revenue workbook (.xlsx)",
+      "Printable daily slot and buffer planner (PDF)",
+      "No-show and deposit policy sheet (PDF)",
+      "Service and buffer starter (.csv) plus linked capacity formulas",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "daily-slot-capacity",
+      "name": "Daily Appointment Capacity & Buffer Calculator",
+      "navLabel": "Daily Slot Capacity",
+      "navHint": "Slots, buffers and revenue",
+      "cardTitle": "Daily Appointment Capacity & Buffer Calculator",
+      "cardDescription": "Calculate realistic appointment slots from open hours, lunch, admin, appointment length, buffer and a utilization cap.",
+      "cardCta": "Plan a day",
+      "icon": "calendar",
+      "seoTitle": "Daily Appointment Capacity & Buffer Calculator (Free) | SlotBuffer",
+      "seoDescription": "Free daily appointment capacity calculator: enter open hours, appointment length, buffer, lunch, admin time, utilization cap and average ticket to get slots per day, booked hours, buffer time and revenue potential.",
+      "eyebrow": "Free capacity planning tool",
+      "heroTitle": "Daily Appointment Capacity & Buffer Calculator",
+      "heroLead": "Find the number of appointments a day can hold without running late or skipping admin.",
+      "metaPills": [
+        "No sign-up",
+        "Buffer + utilization cap",
+        "Works on mobile"
+      ],
+      "intro": "A calendar with eight open hours does not hold eight hours of appointments. Lunch, admin, cleanup and buffers take a share, and a sane day leaves room for overrun. This calculator subtracts the non-client blocks, applies a utilization cap and returns the number of bookable slots, booked hours, buffer time and revenue potential.",
+      "formulaTitle": "How daily slot capacity is calculated",
+      "formulaLead": "Open minutes are reduced by lunch and admin, then capped at a utilization ceiling. Each slot needs appointment time plus buffer.",
+      "formulas": [
+        {
+          "label": "Available minutes",
+          "code": "Open hours × 60 − Lunch minutes − Admin minutes",
+          "note": "Admin includes notes, calls, payment follow-up and the small tasks between clients."
+        },
+        {
+          "label": "Usable appointment minutes",
+          "code": "Available minutes × Max utilization % ÷ 100",
+          "note": "The cap leaves room for overrun and same-day requests."
+        },
+        {
+          "label": "Slots per day",
+          "code": "Floor(Usable minutes ÷ (Appointment length + Buffer))",
+          "note": "Round down to whole appointments. A partial slot is not bookable."
+        },
+        {
+          "label": "Revenue potential",
+          "code": "Slots per day × Average ticket",
+          "note": "This is the daily capacity value before no-shows or discounts."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Open minutes",
+            "8 h × 60",
+            "480 min"
+          ],
+          [
+            "Lunch and admin",
+            "45 + 60",
+            "105 min"
+          ],
+          [
+            "Available minutes",
+            "480 − 105",
+            "375 min"
+          ],
+          [
+            "Usable at 85%",
+            "375 × 0.85",
+            "318.75 min"
+          ],
+          [
+            "Slot cycle",
+            "45-min visit + 10-min buffer",
+            "55 min"
+          ],
+          [
+            "Slots per day",
+            "Floor(318.75 ÷ 55)",
+            "5 slots"
+          ],
+          [
+            "Booked minutes",
+            "5 × 45",
+            "225 min"
+          ],
+          [
+            "Revenue potential",
+            "5 × $85",
+            "$425"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a daily appointment capacity",
+      "steps": [
+        "Enter the hours you are open and willing to see clients. Do not include time you never book, such as an early lunch.",
+        "Subtract lunch and a realistic admin block for notes, calls and payment follow-up.",
+        "Enter the appointment length for the service mix you plan to sell.",
+        "Add a buffer between appointments for cleanup, reset, notes and the next client's arrival.",
+        "Set a utilization cap below 100%. 80–90% leaves room for overrun, same-day requests and the appointment that runs long.",
+        "Check the revenue potential against your weekly target and adjust hours, ticket or utilization rather than squeezing in one more slot."
+      ],
+      "notes": [
+        {
+          "heading": "A full calendar is not the same as full utilization",
+          "body": "A day can look full because lunch is booked and two clients overlap while the practitioner catches up on notes. The capacity calculator shows the number of slots the day can hold with buffers and admin included. If the calendar needs more appointments than that, the answer is more open hours or a shorter service, not a thinner buffer."
+        },
+        {
+          "heading": "The utilization cap protects the whole week",
+          "body": "Booking every usable minute works for a week and then fails on the first overrun. A cap around 85% leaves enough slack to absorb a late arrival, a treatment that takes longer or an urgent add-on. The open capacity is not lost revenue; it is the space that keeps the rest of the week on time."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many appointments can I fit in an 8-hour day?",
+          "a": "It depends on appointment length, buffer, lunch and admin time. With 45-minute appointments, 10-minute buffers, 45 minutes for lunch, 60 minutes for admin and an 85% cap, an 8-hour day fits five appointments. Shorter services or less admin time allow more."
+        },
+        {
+          "q": "Should lunch and admin time be included in appointment capacity?",
+          "a": "Yes, if you want a capacity number you can actually book. Lunch and admin are part of the day. Leaving them out creates a calendar that looks open but has no room for notes, payment follow-up or eating."
+        },
+        {
+          "q": "What utilization cap should I use?",
+          "a": "80–90% is a practical range for most appointment businesses. Use 80% if your services often run long or you handle same-day requests, and 90% if your schedule is very repeatable. A cap above 95% leaves almost no slack for overrun."
+        }
+      ],
+      "calc": {
+        "title": "Daily Appointment Capacity & Buffer Calculator",
+        "subtitle": "Open hours, appointment length, buffer and cap to daily slots and revenue potential.",
+        "kicker": "Daily capacity",
+        "note": "Keep lunch and admin in the calculation. A calendar is not full capacity if it has no room to breathe.",
+        "presets": [
+          {
+            "key": "physio-clinic",
+            "label": "Physio clinic",
+            "values": {
+              "openHours": 8,
+              "appointmentMin": 30,
+              "bufferMin": 5,
+              "lunchMin": 30,
+              "adminMin": 45,
+              "maxUtilPct": 85,
+              "avgTicket": 65
+            }
+          },
+          {
+            "key": "salon",
+            "label": "Salon day",
+            "values": {
+              "openHours": 9,
+              "appointmentMin": 50,
+              "bufferMin": 10,
+              "lunchMin": 45,
+              "adminMin": 45,
+              "maxUtilPct": 90,
+              "avgTicket": 95
+            }
+          },
+          {
+            "key": "consultant",
+            "label": "Consultant day",
+            "values": {
+              "openHours": 7,
+              "appointmentMin": 45,
+              "bufferMin": 10,
+              "lunchMin": 30,
+              "adminMin": 60,
+              "maxUtilPct": 80,
+              "avgTicket": 140
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "openHours",
+            "label": "Open hours per day",
+            "type": "number",
+            "default": 8,
+            "min": 1,
+            "max": 16,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "appointmentMin",
+            "label": "Appointment length",
+            "type": "number",
+            "default": 45,
+            "min": 5,
+            "max": 480,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "bufferMin",
+            "label": "Buffer between appointments",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 120,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "lunchMin",
+            "label": "Lunch break",
+            "type": "number",
+            "default": 45,
+            "min": 0,
+            "max": 180,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "adminMin",
+            "label": "Admin time",
+            "type": "number",
+            "default": 60,
+            "min": 0,
+            "max": 240,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "maxUtilPct",
+            "label": "Utilization cap",
+            "type": "range",
+            "default": 85,
+            "min": 40,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "avgTicket",
+            "label": "Average ticket",
+            "type": "number",
+            "default": 85,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var openHours=Math.max(0,Number(v.openHours));var appt=Math.max(1,Number(v.appointmentMin));var buffer=Math.max(0,Number(v.bufferMin));var lunch=Math.max(0,Number(v.lunchMin));var admin=Math.max(0,Number(v.adminMin));var util=Math.min(100,Math.max(0,Number(v.maxUtilPct)));var ticket=Math.max(0,Number(v.avgTicket));var openMinutes=openHours*60;var blocked=lunch+admin;var availableMinutes=Math.max(0,openMinutes-blocked);var usableMinutes=availableMinutes*util/100;var cycleMinutes=appt+buffer;var slotsPerDay=cycleMinutes>0?Math.floor(usableMinutes/cycleMinutes):0;var bookedMinutes=slotsPerDay*appt;var bufferMinutes=slotsPerDay*buffer;var bookedHours=bookedMinutes/60;var bufferHours=bufferMinutes/60;var revenuePotential=slotsPerDay*ticket;var utilizationPct=availableMinutes>0?bookedMinutes/availableMinutes*100:0;return {slotsPerDay:slotsPerDay,revenuePotential:revenuePotential,bookedHours:bookedHours,bufferHours:bufferHours,openMinutes:openMinutes,blockedMinutes:blocked,availableMinutes:availableMinutes,usableMinutes:usableMinutes,cycleMinutes:cycleMinutes,bookedMinutes:bookedMinutes,utilizationPct:utilizationPct};",
+        "results": [
+          {
+            "key": "slotsPerDay",
+            "label": "Slots per day",
+            "format": "integer",
+            "sub": "Bookable appointments after buffers and cap"
+          },
+          {
+            "key": "revenuePotential",
+            "label": "Daily revenue potential",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Slots multiplied by average ticket"
+          },
+          {
+            "key": "bookedHours",
+            "label": "Booked client hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "Appointment time only, excluding buffers"
+          },
+          {
+            "key": "bufferHours",
+            "label": "Buffer time",
+            "format": "number",
+            "digits": 2,
+            "sub": "Reset and turnaround time between clients"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "openMinutes",
+            "label": "Open minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "blockedMinutes",
+            "label": "Lunch and admin minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "availableMinutes",
+            "label": "Available minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "usableMinutes",
+            "label": "Usable minutes after cap",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "cycleMinutes",
+            "label": "Minutes per slot cycle",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "bookedMinutes",
+            "label": "Booked appointment minutes",
+            "format": "number",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.maxUtilPct > 95",
+            "level": "warn",
+            "text": "A cap above 95% leaves almost no room for overrun or same-day requests. Try 85% and see whether the week feels more predictable."
+          },
+          {
+            "when": "v.bufferMin < 5",
+            "level": "info",
+            "text": "A buffer below five minutes is tight unless the service needs no reset. Check the turnaround planner for cleanup, setup and notes."
+          },
+          {
+            "when": "m.slotsPerDay === 0",
+            "level": "warn",
+            "text": "No whole slots fit with these settings. Reduce lunch or admin, extend open hours or shorten the appointment or buffer."
+          },
+          {
+            "when": "m.slotsPerDay > 0",
+            "level": "ok",
+            "text": "Use the slot count as the booking ceiling. Keep lunch and admin blocked in the calendar so the day matches the plan."
+          }
+        ],
+        "copy": {
+          "title": "SLOTBUFFER — DAILY SLOT CAPACITY",
+          "lines": [
+            "Day: {openHours} open hours · {appointmentMin}-min appointments · {bufferMin}-min buffer · {maxUtilPct}% cap",
+            "Open minutes: {openMinutes} · lunch and admin: {blockedMinutes} · available: {availableMinutes} · usable: {usableMinutes}",
+            "Slots per day: {slotsPerDay} · booked client hours: {bookedHours} · buffer hours: {bufferHours}",
+            "Daily revenue potential at {avgTicket} average ticket: {revenuePotential}"
+          ],
+          "footer": "Keep lunch, admin and buffers blocked in the live calendar. A slot count above the cap is an overbooked day."
+        }
+      }
+    },
+    {
+      "slug": "noshow-impact-calculator",
+      "name": "No-Show Revenue Impact & Deposit Calculator",
+      "navLabel": "No-Show Calculator",
+      "navHint": "Lost revenue and deposits",
+      "cardTitle": "No-Show Revenue Impact & Deposit Calculator",
+      "cardDescription": "Estimate monthly and annual revenue lost to no-shows, the deposit per booking and the net loss after recovered deposits.",
+      "cardCta": "Measure no-shows",
+      "icon": "wallet",
+      "seoTitle": "No-Show Revenue Impact & Deposit Calculator (Free) | SlotBuffer",
+      "seoDescription": "Free no-show calculator for service businesses: enter weekly appointments, no-show rate, average ticket, deposit percentage and recovery rate to see monthly lost revenue, annual net loss and deposit per booking.",
+      "eyebrow": "Free no-show tool",
+      "heroTitle": "No-Show Revenue Impact & Deposit Calculator",
+      "heroLead": "Put a number on missed appointments and see how much a deposit actually recovers.",
+      "metaPills": [
+        "No sign-up",
+        "Deposit recovery",
+        "Works on mobile"
+      ],
+      "intro": "No-shows cost more than the missed ticket. They leave a gap that is hard to refill, and the cost repeats every week. This calculator turns weekly appointments and a no-show rate into monthly and annual lost revenue, then compares it with the deposit collected per booking and the share of deposits the business actually keeps.",
+      "formulaTitle": "How the no-show loss is calculated",
+      "formulaLead": "Weekly no-shows are multiplied by the average ticket. Annual lost revenue is reduced by the deposits recovered from no-shows to show the net exposure.",
+      "formulas": [
+        {
+          "label": "Weekly no-shows",
+          "code": "Appointments per week × No-show % ÷ 100",
+          "note": "Use a real no-show count from the last month, not a hopeful target."
+        },
+        {
+          "label": "Annual lost revenue",
+          "code": "Weekly no-shows × Average ticket × Working weeks",
+          "note": "This is the gross revenue missing from the calendar before any deposit recovery."
+        },
+        {
+          "label": "Deposit recovered per no-show",
+          "code": "Average ticket × Deposit % × Recovery %",
+          "note": "Recovery accounts for deposits waived, refunded or never collected."
+        },
+        {
+          "label": "Net annual loss",
+          "code": "Max(0, Annual lost revenue − Annual recovered deposits)",
+          "note": "This is the exposure left after the current deposit policy."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Weekly appointments",
+            "Enter the booked volume",
+            "40"
+          ],
+          [
+            "No-show rate",
+            "8%",
+            "3.2 no-shows/week"
+          ],
+          [
+            "Average ticket",
+            "Enter the service value",
+            "$85"
+          ],
+          [
+            "Weekly lost revenue",
+            "3.2 × $85",
+            "$272"
+          ],
+          [
+            "Monthly lost revenue",
+            "$272 × 4.333",
+            "$1,178.67"
+          ],
+          [
+            "Annual lost revenue",
+            "$272 × 48 weeks",
+            "$13,056"
+          ],
+          [
+            "Deposit recovered",
+            "$85 × 25% × 80%",
+            "$17 per no-show"
+          ],
+          [
+            "Net annual loss",
+            "$13,056 − $2,611",
+            "$10,445"
+          ]
+        ]
+      },
+      "howToTitle": "How to measure no-show loss and set a deposit",
+      "steps": [
+        "Count booked appointments and no-shows for the last four weeks. Use a real numerator and denominator, not a guess.",
+        "Enter the average ticket for the service mix that no-shows most often.",
+        "Set the deposit percentage you plan to charge at booking. 20–30% is common for salons and clinics; coaching often uses more.",
+        "Estimate the share of deposits you actually keep. If staff waive the fee to avoid conflict, the recovery rate is lower than the policy suggests.",
+        "Compare monthly and annual net loss with the revenue from one extra appointment. That shows how many slots the policy needs to protect.",
+        "Publish the deposit and cancellation terms on the booking page and confirm them again at 48 hours."
+      ],
+      "notes": [
+        {
+          "heading": "A deposit is not a penalty; it is a commitment device",
+          "body": "Most clients do not book with the intention of cancelling. A deposit makes the appointment feel real and gives the business a way to cover the empty slot. Keep the terms simple and visible at booking, and apply them consistently. A policy that is enforced for one client and waived for another trains clients to ignore it."
+        },
+        {
+          "heading": "Gross no-show cost is only half the story",
+          "body": "The calculator shows gross lost revenue and the net after recovered deposits. If a deposit recovers 20% of the ticket, the business still carries the rest of the gap. That is useful information: it shows whether the deposit is high enough to change behavior or simply a small tax on cancellations."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a normal no-show rate for appointment businesses?",
+          "a": "It varies widely by service and reminder process. Many businesses see 5–10% without deposits and 2–5% with deposits and reminders. Track your own four-week rate and compare it after a policy change rather than aiming at someone else's benchmark."
+        },
+        {
+          "q": "How much deposit should I charge?",
+          "a": "20–30% of the ticket is a common starting point for salons and clinics, while coaching and consulting may use 50% or full prepayment for new clients. The right number should cover part of the empty-slot cost without creating too much friction at booking."
+        },
+        {
+          "q": "Why is my recovered deposit lower than the deposit percentage?",
+          "a": "Recovery includes deposits that are waived, refunded, discounted or never collected. If the policy says 25% but staff often waive it, the recovered amount is less than 25%. Track the actual recovery rate to see the real protection."
+        }
+      ],
+      "calc": {
+        "title": "No-Show Revenue Impact & Deposit Calculator",
+        "subtitle": "Weekly appointments, no-show rate, ticket and deposit recovery to net loss.",
+        "kicker": "No-show exposure",
+        "note": "Use four weeks of real bookings. Recovery is the share of no-show deposits you actually keep.",
+        "presets": [
+          {
+            "key": "hair-salon",
+            "label": "Hair salon",
+            "values": {
+              "appointmentsWeek": 40,
+              "noShowPct": 8,
+              "avgTicket": 85,
+              "depositPct": 25,
+              "recoveredPct": 80,
+              "weeksYear": 48
+            }
+          },
+          {
+            "key": "dental-clinic",
+            "label": "Dental clinic",
+            "values": {
+              "appointmentsWeek": 55,
+              "noShowPct": 5,
+              "avgTicket": 120,
+              "depositPct": 20,
+              "recoveredPct": 90,
+              "weeksYear": 48
+            }
+          },
+          {
+            "key": "coach",
+            "label": "Coaching practice",
+            "values": {
+              "appointmentsWeek": 22,
+              "noShowPct": 6,
+              "avgTicket": 140,
+              "depositPct": 50,
+              "recoveredPct": 75,
+              "weeksYear": 46
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "appointmentsWeek",
+            "label": "Appointments per week",
+            "type": "number",
+            "default": 40,
+            "min": 1,
+            "max": 500,
+            "step": 1
+          },
+          {
+            "key": "noShowPct",
+            "label": "No-show rate",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "avgTicket",
+            "label": "Average ticket",
+            "type": "number",
+            "default": 85,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "depositPct",
+            "label": "Deposit at booking",
+            "type": "range",
+            "default": 25,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "recoveredPct",
+            "label": "Deposit recovery rate",
+            "type": "range",
+            "default": 80,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "weeksYear",
+            "label": "Working weeks per year",
+            "type": "number",
+            "default": 48,
+            "min": 20,
+            "max": 52,
+            "step": 1
+          }
+        ],
+        "compute": "var appts=Math.max(0,Number(v.appointmentsWeek));var noShow=Math.max(0,Number(v.noShowPct));var ticket=Math.max(0,Number(v.avgTicket));var deposit=Math.max(0,Number(v.depositPct));var recovery=Math.min(100,Math.max(0,Number(v.recoveredPct)));var weeks=Math.max(1,Number(v.weeksYear));var noShowsWeek=appts*noShow/100;var lostPerWeek=noShowsWeek*ticket;var lostMonth=lostPerWeek*(52/12);var lostYear=lostPerWeek*weeks;var depositPerBooking=ticket*deposit/100;var recoveredPerNoShow=depositPerBooking*recovery/100;var annualNoShows=noShowsWeek*weeks;var annualRecovered=annualNoShows*recoveredPerNoShow;var netLossYear=Math.max(0,lostYear-annualRecovered);var depositCoveragePct=lostYear>0?annualRecovered/lostYear*100:0;return {monthlyLostRevenue:lostMonth,annualNetLoss:netLossYear,annualNoShows:annualNoShows,depositPerBooking:depositPerBooking,noShowsWeek:noShowsWeek,lostPerWeek:lostPerWeek,annualLostRevenue:lostYear,annualRecovered:annualRecovered,depositCoveragePct:depositCoveragePct};",
+        "results": [
+          {
+            "key": "monthlyLostRevenue",
+            "label": "Monthly lost revenue",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Gross revenue lost to no-shows per month"
+          },
+          {
+            "key": "annualNetLoss",
+            "label": "Net annual loss",
+            "format": "currency",
+            "digits": 0,
+            "sub": "After recovered no-show deposits"
+          },
+          {
+            "key": "annualNoShows",
+            "label": "No-shows per year",
+            "format": "number",
+            "digits": 1,
+            "sub": "Weekly no-shows × working weeks"
+          },
+          {
+            "key": "depositPerBooking",
+            "label": "Deposit per booking",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Ticket multiplied by deposit percentage"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "noShowsWeek",
+            "label": "No-shows per week",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "lostPerWeek",
+            "label": "Lost revenue per week",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "annualLostRevenue",
+            "label": "Gross annual lost revenue",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "annualRecovered",
+            "label": "Deposits recovered in a year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "depositCoveragePct",
+            "label": "Share of loss covered by deposits",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "annualNetLoss",
+            "label": "Net annual loss",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.noShowPct >= 10",
+            "level": "warn",
+            "text": "A no-show rate of 10% or more is a serious leak. Add a deposit, send reminders at 48 and 24 hours and ask new clients to confirm by reply."
+          },
+          {
+            "when": "m.depositCoveragePct < 50",
+            "level": "info",
+            "text": "Deposits cover less than half of the no-show loss. Consider a higher deposit or a short-notice cancellation fee, then track whether the no-show rate falls."
+          },
+          {
+            "when": "v.depositPct === 0",
+            "level": "warn",
+            "text": "No deposit is being collected. Even a modest deposit changes booking behavior and gives the business something to recover from an empty slot."
+          },
+          {
+            "when": "m.annualNoShows > 0",
+            "level": "ok",
+            "text": "Compare the annual net loss with the revenue from a few extra appointments. The result shows how much capacity the policy needs to protect."
+          }
+        ],
+        "copy": {
+          "title": "SLOTBUFFER — NO-SHOW IMPACT",
+          "lines": [
+            "Volume: {appointmentsWeek} appointments/week · {noShowPct}% no-show rate · {weeksYear} weeks/year",
+            "No-shows: {noShowsWeek} per week · {annualNoShows} per year",
+            "Lost revenue: {lostPerWeek} per week · {monthlyLostRevenue} per month · {annualLostRevenue} per year",
+            "Deposit: {depositPct}% of {avgTicket} = {depositPerBooking} per booking · recovery {recoveredPct}%",
+            "Recovered per year: {annualRecovered} ({depositCoveragePct} of loss) · net annual loss: {annualNetLoss}"
+          ],
+          "footer": "Publish deposit and cancellation terms at booking. Compare the no-show rate before and after any policy change."
+        }
+      }
+    },
+    {
+      "slug": "service-turnaround-planner",
+      "name": "True Service Length & Turnaround Planner",
+      "navLabel": "Turnaround Planner",
+      "navHint": "Setup, cleanup and overrun",
+      "cardTitle": "True Service Length & Turnaround Planner",
+      "cardDescription": "Calculate the real service cycle from appointment length, overrun, setup, cleanup and buffer, then see daily chair hours and span.",
+      "cardCta": "Plan a turnaround",
+      "icon": "clock",
+      "seoTitle": "True Service Length & Turnaround Planner (Free) | SlotBuffer",
+      "seoDescription": "Free service turnaround calculator: enter appointment length, setup, cleanup, overrun and buffer to see true service time, full cycle time, daily chair hours and scheduled span.",
+      "eyebrow": "Free turnaround tool",
+      "heroTitle": "True Service Length & Turnaround Planner",
+      "heroLead": "Price the appointment from the real cycle, not the best-case treatment time.",
+      "metaPills": [
+        "No sign-up",
+        "Setup + cleanup + overrun",
+        "Works on mobile"
+      ],
+      "intro": "An appointment is not only the hands-on service. It includes setup, cleanup, notes, a realistic overrun and a buffer before the next client. This planner builds the true service cycle from those pieces so your calendar, quotes and daily span match what actually happens in the room.",
+      "formulaTitle": "How the true service cycle is calculated",
+      "formulaLead": "The service time is increased by an overrun allowance, then setup and cleanup are added. A buffer completes the cycle between appointments.",
+      "formulas": [
+        {
+          "label": "Service with overrun",
+          "code": "Service minutes × (1 + Overrun % ÷ 100)",
+          "note": "Overrun covers the small delays that happen in a normal appointment."
+        },
+        {
+          "label": "True service minutes",
+          "code": "Service with overrun + Setup + Cleanup",
+          "note": "Setup is room, tools and client prep; cleanup is reset, sanitising and notes."
+        },
+        {
+          "label": "Full cycle",
+          "code": "True service minutes + Buffer",
+          "note": "The cycle is the calendar time one appointment consumes."
+        },
+        {
+          "label": "Daily chair hours",
+          "code": "True service minutes × Appointments per day ÷ 60",
+          "note": "This is hands-on and reset time, before buffers and admin."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Service time",
+            "Booked appointment length",
+            "90 min"
+          ],
+          [
+            "Overrun",
+            "90 × 12%",
+            "10.8 min"
+          ],
+          [
+            "Setup",
+            "Room and tools",
+            "10 min"
+          ],
+          [
+            "Cleanup",
+            "Reset, sanitise and notes",
+            "15 min"
+          ],
+          [
+            "True service",
+            "90 + 10.8 + 10 + 15",
+            "125.8 min"
+          ],
+          [
+            "Buffer",
+            "Between clients",
+            "10 min"
+          ],
+          [
+            "Full cycle",
+            "125.8 + 10",
+            "135.8 min"
+          ],
+          [
+            "Daily span",
+            "135.8 × 4 appointments",
+            "9.1 h"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a turnaround that matches the room",
+      "steps": [
+        "Enter the appointment length you currently book for the service.",
+        "Add setup time for room prep, tools, products and client settling.",
+        "Add cleanup time for reset, sanitising, notes and the next client's welcome.",
+        "Add an overrun allowance. 8–15% is a practical range for services with variability.",
+        "Add a buffer between appointments. If the buffer is zero, every overrun pushes the whole day.",
+        "Compare the full cycle with your actual calendar. If the day runs late, the issue is usually setup, cleanup or overrun, not the service itself."
+      ],
+      "notes": [
+        {
+          "heading": "The service is not the appointment",
+          "body": "A 60-minute treatment can easily consume 80 minutes of calendar time once setup, cleanup and a buffer are counted. Quoting and scheduling from the treatment time alone makes the day look more profitable and less full than it is. The true cycle is the number the calendar needs."
+        },
+        {
+          "heading": "Overrun is normal, not a failure",
+          "body": "Appointments vary because people arrive late, need extra care or ask a question at the end. A 10% overrun allowance is not pessimism; it is the shape of real service work. If overrun is consistently above 20%, look at the service definition, the room setup or the booking interval."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should setup and cleanup be included in the appointment length?",
+          "a": "Include them in the cycle even if the client-facing appointment is shorter. The calendar needs to hold setup, the service, cleanup and a buffer. Showing the full cycle keeps the next booking from landing on top of the reset."
+        },
+        {
+          "q": "What overrun percentage is realistic?",
+          "a": "8–15% is a practical starting range for most personal services. Use more for treatments with variable complexity or new clients, and less for a tightly scripted follow-up. Check three real days before settling on a number."
+        },
+        {
+          "q": "How does the full cycle affect daily capacity?",
+          "a": "Daily capacity is based on the full cycle, not the service time. A 90-minute service with a 136-minute full cycle can fit fewer appointments than the treatment length suggests. The free daily slot capacity calculator uses the same logic."
+        }
+      ],
+      "calc": {
+        "title": "True Service Length & Turnaround Planner",
+        "subtitle": "Service, overrun, setup, cleanup and buffer to a real appointment cycle.",
+        "kicker": "Service turnaround",
+        "note": "Use the cycle for the calendar and the true service time for the quote. Both are shown.",
+        "presets": [
+          {
+            "key": "hair-colour",
+            "label": "Hair colour",
+            "values": {
+              "serviceMin": 90,
+              "setupMin": 10,
+              "cleanupMin": 15,
+              "overrunPct": 12,
+              "bufferMin": 10,
+              "dailyAppointments": 4
+            }
+          },
+          {
+            "key": "massage",
+            "label": "Massage",
+            "values": {
+              "serviceMin": 50,
+              "setupMin": 5,
+              "cleanupMin": 8,
+              "overrunPct": 8,
+              "bufferMin": 10,
+              "dailyAppointments": 6
+            }
+          },
+          {
+            "key": "dental-hygiene",
+            "label": "Dental hygiene",
+            "values": {
+              "serviceMin": 40,
+              "setupMin": 6,
+              "cleanupMin": 8,
+              "overrunPct": 15,
+              "bufferMin": 8,
+              "dailyAppointments": 8
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "serviceMin",
+            "label": "Service time",
+            "type": "number",
+            "default": 90,
+            "min": 5,
+            "max": 600,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "setupMin",
+            "label": "Setup time",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "min"
+          },
+          {
+            "key": "cleanupMin",
+            "label": "Cleanup time",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "min"
+          },
+          {
+            "key": "overrunPct",
+            "label": "Overrun allowance",
+            "type": "range",
+            "default": 12,
+            "min": 0,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "bufferMin",
+            "label": "Buffer between clients",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "min"
+          },
+          {
+            "key": "dailyAppointments",
+            "label": "Appointments per day",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 30,
+            "step": 1
+          }
+        ],
+        "compute": "var service=Math.max(1,Number(v.serviceMin));var setup=Math.max(0,Number(v.setupMin));var cleanup=Math.max(0,Number(v.cleanupMin));var overrun=Math.max(0,Number(v.overrunPct));var buffer=Math.max(0,Number(v.bufferMin));var daily=Math.max(1,Math.round(Number(v.dailyAppointments)));var overrunMinutes=service*overrun/100;var serviceWithOverrun=service+overrunMinutes;var trueServiceMin=serviceWithOverrun+setup+cleanup;var cycleMin=trueServiceMin+buffer;var dailyChairMinutes=trueServiceMin*daily;var scheduledSpanMinutes=cycleMin*daily;var dailyChairHours=dailyChairMinutes/60;var scheduledSpanHours=scheduledSpanMinutes/60;var bufferTotalMin=buffer*daily;return {trueServiceMin:trueServiceMin,cycleMin:cycleMin,dailyChairHours:dailyChairHours,scheduledSpanHours:scheduledSpanHours,overrunMinutes:overrunMinutes,setupMin:setup,cleanupMin:cleanup,bufferTotalMin:bufferTotalMin,serviceWithOverrun:serviceWithOverrun};",
+        "results": [
+          {
+            "key": "trueServiceMin",
+            "label": "True service time",
+            "format": "number",
+            "digits": 1,
+            "sub": "Service plus overrun, setup and cleanup"
+          },
+          {
+            "key": "cycleMin",
+            "label": "Full appointment cycle",
+            "format": "number",
+            "digits": 1,
+            "sub": "True service plus buffer between clients"
+          },
+          {
+            "key": "dailyChairHours",
+            "label": "Daily service hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "True service time across the day"
+          },
+          {
+            "key": "scheduledSpanHours",
+            "label": "Daily scheduled span",
+            "format": "number",
+            "digits": 2,
+            "sub": "Full cycles across the day"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "overrunMinutes",
+            "label": "Overrun allowance",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "setupMin",
+            "label": "Setup time",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "cleanupMin",
+            "label": "Cleanup time",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "bufferTotalMin",
+            "label": "Daily buffer total",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "trueServiceMin",
+            "label": "True service time",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "cycleMin",
+            "label": "Full cycle",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.overrunPct >= 20",
+            "level": "info",
+            "text": "Overrun at 20% or more is a signal. Check whether the service definition, room setup or booking interval needs to change before adding more clients."
+          },
+          {
+            "when": "v.bufferMin < 5",
+            "level": "warn",
+            "text": "A buffer below five minutes leaves no room for cleanup overrun or a late arrival. The cycle will spill into the next appointment."
+          },
+          {
+            "when": "m.scheduledSpanHours > 8",
+            "level": "info",
+            "text": "The scheduled span is over eight hours before lunch and admin. Confirm the day still has room for breaks and notes."
+          },
+          {
+            "when": "m.cycleMin > 0",
+            "level": "ok",
+            "text": "Use the full cycle for the calendar and the true service time for pricing and chair-time planning."
+          }
+        ],
+        "copy": {
+          "title": "SLOTBUFFER — SERVICE TURNAROUND",
+          "lines": [
+            "Service: {serviceMin} min · setup: {setupMin} min · cleanup: {cleanupMin} min · overrun: {overrunPct}%",
+            "Overrun: {overrunMinutes} min · true service time: {trueServiceMin} min · buffer: {bufferMin} min · full cycle: {cycleMin} min",
+            "Schedule: {dailyAppointments} appointments/day · daily service hours: {dailyChairHours} · daily span: {scheduledSpanHours} h",
+            "Buffer time across the day: {bufferTotalMin} min"
+          ],
+          "footer": "Check three real service days against this cycle. Adjust setup, cleanup or overrun before increasing daily appointments."
+        }
+      }
+    },
+    {
+      "slug": "utilization-revenue-target",
+      "name": "Weekly Booking Utilization & Revenue Calculator",
+      "navLabel": "Booking Revenue Calculator",
+      "navHint": "Utilization, revenue and gap",
+      "cardTitle": "Weekly Booking Utilization & Revenue Calculator",
+      "cardDescription": "Compare available and booked hours, average ticket and service length with a monthly revenue target to see the utilization and appointment gap.",
+      "cardCta": "Check a week",
+      "icon": "chart",
+      "seoTitle": "Weekly Booking Utilization & Revenue Calculator (Free) | SlotBuffer",
+      "seoDescription": "Free booking utilization calculator: enter available hours, booked hours, average ticket, average service time and monthly target to see utilization, monthly revenue, target gap and extra appointments needed.",
+      "eyebrow": "Free revenue planning tool",
+      "heroTitle": "Weekly Booking Utilization & Revenue Calculator",
+      "heroLead": "See how full the week is, what it earns and how many bookings close the gap.",
+      "metaPills": [
+        "No sign-up",
+        "Utilization + target gap",
+        "Works on mobile"
+      ],
+      "intro": "A utilization number on its own does not pay the bills. This calculator turns available and booked hours into revenue, compares the month with a target and converts the gap into appointments and hours. It also shows the value of the open capacity still sitting in the calendar.",
+      "formulaTitle": "How booking utilization and revenue are calculated",
+      "formulaLead": "Booked hours are converted into appointments using average service length. Revenue comes from appointments and average ticket, then the gap to target is converted back into bookings.",
+      "formulas": [
+        {
+          "label": "Booking utilization",
+          "code": "Booked hours ÷ Available hours × 100",
+          "note": "Available hours should exclude lunch, admin and days off."
+        },
+        {
+          "label": "Booked appointments per week",
+          "code": "Booked hours × 60 ÷ Average service minutes",
+          "note": "Use the service time that actually consumes booked capacity."
+        },
+        {
+          "label": "Monthly revenue",
+          "code": "Booked appointments × Average ticket × Weeks per month",
+          "note": "Weeks per month is 52 ÷ 12, or 4.33."
+        },
+        {
+          "label": "Gap to target",
+          "code": "Max(0, Monthly target − Monthly revenue) ÷ Average ticket",
+          "note": "The result is the number of extra appointments needed to reach the target."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Available hours",
+            "Open appointment hours",
+            "36 h"
+          ],
+          [
+            "Booked hours",
+            "Hours already on the calendar",
+            "30 h"
+          ],
+          [
+            "Utilization",
+            "30 ÷ 36",
+            "83.3%"
+          ],
+          [
+            "Appointments per week",
+            "30 × 60 ÷ 45",
+            "40"
+          ],
+          [
+            "Weekly revenue",
+            "40 × $95",
+            "$3,800"
+          ],
+          [
+            "Monthly revenue",
+            "$3,800 × 4.33",
+            "$16,454"
+          ],
+          [
+            "Monthly target",
+            "Enter the target",
+            "$12,000"
+          ],
+          [
+            "Gap",
+            "Max(0, $12,000 − $16,454)",
+            "$0"
+          ]
+        ]
+      },
+      "howToTitle": "How to close a booking revenue gap",
+      "steps": [
+        "Enter the hours you actually open for appointments after lunch, admin and days off.",
+        "Enter booked hours from the calendar for the current week. Do not include buffer or admin blocks.",
+        "Use the average ticket and average service time for the mix of work you sell.",
+        "Enter the monthly revenue target. If the month is already above target, use the open-capacity value to decide whether to add availability or protect the week.",
+        "If there is a gap, divide it by the average ticket to see how many extra appointments are needed, then check whether open hours can hold them.",
+        "Adjust the rate, the service mix, the open hours or the marketing plan. The gap is a scheduling and pricing problem, not just a sales problem."
+      ],
+      "notes": [
+        {
+          "heading": "High utilization can still miss the target",
+          "body": "A calendar can be 85% full and still miss the revenue target if the average ticket is too low or the service mix is wrong. The utilization number tells you how much room is left; revenue tells you whether the room is filled with the right work. Look at both together before adding hours."
+        },
+        {
+          "heading": "Open capacity has a value",
+          "body": "The empty hours in the week are not just a gap; they are capacity you have already paid for through rent, software and your own time. Pricing that capacity at the average ticket shows what the open slots could earn if they were booked. That number makes the cost of a slow week visible."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good booking utilization for a service business?",
+          "a": "Most service businesses run best between 75% and 90% of available appointment hours once lunch and admin are excluded. Above 90% is hard to sustain without overruns; below 70% usually means there is room to fill or the service mix needs attention."
+        },
+        {
+          "q": "Should I calculate utilization from open hours or working hours?",
+          "a": "Use available appointment hours, after lunch, admin, days off and non-client blocks. Dividing booked hours by total working hours makes utilization look lower and hides how much of the bookable calendar is actually sold."
+        },
+        {
+          "q": "How do I convert a revenue gap into appointments?",
+          "a": "Divide the monthly gap by the average ticket. If the gap is $1,490 and the average ticket is $180, you need about 8.3 extra appointments a month. Check whether the open hours in the week can hold them before increasing marketing spend."
+        }
+      ],
+      "calc": {
+        "title": "Weekly Booking Utilization & Revenue Calculator",
+        "subtitle": "Available hours, booked hours, ticket and service time to revenue and target gap.",
+        "kicker": "Booking revenue",
+        "note": "Use bookable hours after lunch and admin. The open capacity value shows what empty slots could earn.",
+        "presets": [
+          {
+            "key": "full-salon",
+            "label": "Full salon week",
+            "values": {
+              "availableHoursWeek": 36,
+              "bookedHoursWeek": 30,
+              "avgTicket": 95,
+              "avgServiceMin": 45,
+              "targetRevenueMonth": 12000,
+              "weeksMonth": 4.33
+            }
+          },
+          {
+            "key": "coach",
+            "label": "Coaching week",
+            "values": {
+              "availableHoursWeek": 25,
+              "bookedHoursWeek": 18,
+              "avgTicket": 140,
+              "avgServiceMin": 60,
+              "targetRevenueMonth": 8000,
+              "weeksMonth": 4.33
+            }
+          },
+          {
+            "key": "trades",
+            "label": "Trade services",
+            "values": {
+              "availableHoursWeek": 40,
+              "bookedHoursWeek": 26,
+              "avgTicket": 180,
+              "avgServiceMin": 90,
+              "targetRevenueMonth": 15000,
+              "weeksMonth": 4.33
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "availableHoursWeek",
+            "label": "Available appointment hours per week",
+            "type": "number",
+            "default": 32,
+            "min": 1,
+            "max": 100,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "bookedHoursWeek",
+            "label": "Booked hours per week",
+            "type": "number",
+            "default": 24,
+            "min": 0,
+            "max": 100,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "avgTicket",
+            "label": "Average ticket",
+            "type": "number",
+            "default": 85,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "avgServiceMin",
+            "label": "Average service time",
+            "type": "number",
+            "default": 45,
+            "min": 5,
+            "max": 480,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "targetRevenueMonth",
+            "label": "Monthly revenue target",
+            "type": "number",
+            "default": 9000,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "weeksMonth",
+            "label": "Weeks per month",
+            "type": "number",
+            "default": 4.33,
+            "min": 2,
+            "max": 5,
+            "step": 0.01
+          }
+        ],
+        "compute": "var available=Math.max(0,Number(v.availableHoursWeek));var booked=Math.max(0,Number(v.bookedHoursWeek));var ticket=Math.max(0,Number(v.avgTicket));var service=Math.max(1,Number(v.avgServiceMin));var target=Math.max(0,Number(v.targetRevenueMonth));var weeks=Math.max(1,Number(v.weeksMonth));var utilizationPct=available>0?booked/available*100:0;var bookedAppointmentsWeek=booked*60/service;var revenueWeek=bookedAppointmentsWeek*ticket;var revenueMonth=revenueWeek*weeks;var targetGap=Math.max(0,target-revenueMonth);var extraAppointmentsNeeded=ticket>0?targetGap/ticket:0;var extraHoursNeeded=extraAppointmentsNeeded*service/60;var openHoursWeek=Math.max(0,available-booked);var openCapacityValue=openHoursWeek*60/service*ticket*weeks;var weeklyTarget=target/weeks;var weeklyGap=Math.max(0,weeklyTarget-revenueWeek);return {utilizationPct:utilizationPct,monthlyRevenue:revenueMonth,targetGap:targetGap,extraAppointmentsNeeded:extraAppointmentsNeeded,bookedAppointmentsWeek:bookedAppointmentsWeek,openHoursWeek:openHoursWeek,revenueWeek:revenueWeek,weeklyTarget:weeklyTarget,weeklyGap:weeklyGap,openCapacityValue:openCapacityValue,extraHoursNeeded:extraHoursNeeded};",
+        "results": [
+          {
+            "key": "utilizationPct",
+            "label": "Booking utilization",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Booked hours divided by available hours"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "Monthly revenue",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Booked appointments × ticket × weeks"
+          },
+          {
+            "key": "targetGap",
+            "label": "Gap to monthly target",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Target minus current monthly revenue"
+          },
+          {
+            "key": "extraAppointmentsNeeded",
+            "label": "Extra appointments needed",
+            "format": "number",
+            "digits": 1,
+            "sub": "Monthly gap divided by average ticket"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "bookedAppointmentsWeek",
+            "label": "Booked appointments per week",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "openHoursWeek",
+            "label": "Open appointment hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "revenueWeek",
+            "label": "Weekly revenue",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "weeklyTarget",
+            "label": "Weekly target",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "weeklyGap",
+            "label": "Weekly gap",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "openCapacityValue",
+            "label": "Monthly value of open capacity",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.bookedHoursWeek > v.availableHoursWeek",
+            "level": "warn",
+            "text": "Booked hours are above available hours. Check that lunch, admin and buffers are blocked in the live calendar before the week becomes unmanageable."
+          },
+          {
+            "when": "m.utilizationPct > 90",
+            "level": "info",
+            "text": "Utilization above 90% leaves little room for overrun or same-day requests. Protect the buffers before adding more bookings."
+          },
+          {
+            "when": "m.targetGap > 0 && m.extraAppointmentsNeeded > m.openHoursWeek * 60 / v.avgServiceMin",
+            "level": "warn",
+            "text": "The open hours cannot hold all the appointments needed for the target. Raise the average ticket, add availability or adjust the target."
+          },
+          {
+            "when": "m.revenueMonth >= v.targetRevenueMonth",
+            "level": "ok",
+            "text": "The month meets or beats target at this mix. Check utilization and no-shows before adding more hours to the calendar."
+          }
+        ],
+        "copy": {
+          "title": "SLOTBUFFER — BOOKING UTILIZATION & REVENUE",
+          "lines": [
+            "Week: {bookedHoursWeek} booked / {availableHoursWeek} available hours · utilization {utilizationPct}",
+            "Booked appointments: {bookedAppointmentsWeek} per week at {avgServiceMin} min and {avgTicket} average ticket",
+            "Revenue: {revenueWeek} per week · {monthlyRevenue} per month · target: {targetRevenueMonth}",
+            "Monthly gap: {targetGap} · extra appointments needed: {extraAppointmentsNeeded} · extra hours needed: {extraHoursNeeded}",
+            "Open capacity: {openHoursWeek} h/week · monthly value at current ticket: {openCapacityValue}"
+          ],
+          "footer": "Use available appointment hours after lunch and admin. Check that open hours can hold the appointments needed before adding marketing spend."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "appointment buffer calculator",
+    "daily appointment capacity calculator",
+    "no show revenue loss calculator",
+    "service business scheduling template",
+    "booking utilization calculator",
+    "appointment slot planner spreadsheet",
+    "salon no show deposit calculator",
+    "clinic appointment capacity template",
+    "service turnaround time calculator",
+    "weekly booking revenue calculator",
+    "deposit policy no show fee",
+    "appointment scheduling buffer time",
+    "time slot capacity planning template",
+    "service business revenue target calculator",
+    "client appointment tracker spreadsheet"
+  ],
+  "guides": [
+    "appointment-buffer-scheduling-guide",
+    "no-show-deposit-revenue-guide"
+  ]
+}
