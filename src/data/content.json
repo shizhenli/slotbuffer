@@ -6,7 +6,7 @@
   "tagline": "Service Appointment Scheduling & Buffer Planning",
   "siteUrl": "https://slotbuffer.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_77eLCHDHpUU3q9rKYQo4hk",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1868,5 +1868,7 @@
   "guides": [
     "appointment-buffer-scheduling-guide",
     "no-show-deposit-revenue-guide"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
